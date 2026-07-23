@@ -1,0 +1,27 @@
+<sdf version="1.11">
+  <model name="sim3-m">
+    <static>true</static>
+    <link name="link">
+
+      <!-- 可视化 -->
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>meshes/env.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+
+      <!-- 碰撞：先用 mesh，后面再优化成 box/cylinder -->
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>meshes/env.glb</uri>
+          </mesh>
+        </geometry>
+      </collision>
+
+    </link>
+
+  </model>
+</sdf>
